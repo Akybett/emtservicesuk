@@ -5,8 +5,7 @@ const TITLE =
   "Event Safety Cover: Medical, Security & Stewarding — A UK Organiser's Overview | EMT Services";
 const DESCRIPTION =
   "A heads-up for UK event organisers on scoping medical, security and stewarding cover — the factors that move the needle, the bits that catch people out, and when to pick up the phone.";
-const URL =
-  "https://emtservicesuk.lovable.app/guides/event-medical-cover-requirements";
+const URL = "https://emtservices.uk/guides/event-medical-cover-requirements";
 
 export const Route = createFileRoute("/guides/event-medical-cover-requirements")({
   head: () => ({

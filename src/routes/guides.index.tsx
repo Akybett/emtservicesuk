@@ -4,7 +4,7 @@ import logoFull from "@/assets/logo-full.png";
 const TITLE = "Event Safety Guides — EMT Services";
 const DESCRIPTION =
   "Practical, plain-English guides for UK event organisers on medical cover, security and compliance — written by an independent event safety company.";
-const URL = "https://emtservicesuk.lovable.app/guides";
+const URL = "https://emtservices.uk/guides";
 
 const guides = [
   {
